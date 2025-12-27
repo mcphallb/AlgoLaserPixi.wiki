@@ -1,4 +1,6 @@
 # Algolaser Help
 
 ## Topics
-* [[AAR]]
+* [[Lightburn Setup]]
+* [[Lasergrbl Setup]]
+* [[ARR]]
